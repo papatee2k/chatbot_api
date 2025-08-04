@@ -1,0 +1,19 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+fastapi = "*"
+uvicorn = "*"
+openai = "*"
+pinecone-client = "*"
+httpx = "*"
+
+[dev-packages]
+black = "*"
+pytest = "*"
+python-dotenv = "*"
+
+[requires]
+python_version = "3.13"
